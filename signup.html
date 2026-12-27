@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    
+    <style>
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;      
+    }
+
+body{
+    background: none;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+
+}
+.container{
+   background: white;
+   width: 350px;
+   max-width: 350px;
+   padding: 30px;
+   border-radius: 12px;
+   box-shadow: 0 8px 20px  rgba(0,0,0, 0.3);
+
+}
+h2{
+    margin-bottom:20px;
+    color: #333;
+    font-size: 28px;
+    text-align:center;
+}
+
+lable{
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+display: inline-block;
+}
+
+input[ type="text"],
+input[ type="password"],
+input[ type="email"],
+select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[ type="text"]:hover,
+input[ type="password"]:hover,
+input[ type="email"]:hover{
+    border-color: #8767c6;    
+}
+
+input[ type="submit"]{
+    width: 100%;
+    padding: 12px;
+    background: rgb(49, 82, 214);
+     border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[ type="submit"]:hover{
+background: rgb(68, 68, 141);
+}
+
+.bottem-text{
+    margin-top: 15px;
+    font-size:14px;
+    text-decoration: none;
+    text-align: center;
+}
+
+a{
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+ }
+
+ a:hover{
+    text-decoration: underline;
+ }
+
+@media(max-width: 400px){
+    .container{
+        padding: 20px;
+    }
+    h2{
+        font-size: 24px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+   <div class="container">
+    <h2>Signup</h2>
+
+    <form action="">
+        <lable> Username: </lable><br>
+        <input type="text" placeholder="enter username" value=""><br> <br>
+
+         <lable> email: </lable><br>
+        <input type="email" placeholder="enter email" value=""><br> <br>
+
+         <lable> password: </lable><br>
+        <input type="password" placeholder="enter password" value=""><br> <br>
+
+        <lable>  re-enter password: </lable><br>
+        <input type="password" placeholder="repeat password" value=""><br> <br>
+
+        <input type="checkbox">
+        <lable> remember Me </lable><br> <br>
+
+        <p> select gender </p>
+        <input type="radio" id="male" name="gender" value="male">
+        <lable>Male </lable>
+        <input type="radio" id="female" name="gender" value="female">
+        <lable>Female </lable><br><br>
+
+        <lable> Select Role</lable>
+        <select>
+        <option value="">--select role--</option>
+         <option value="">user</option>
+         <option value="">admin</option>
+         </select>
+<br><br>
+        
+        <input type="submit" value="Signup">
+    </form>
+
+    <p class="bottem-text"> Have account ? <a href="login.html"> Login here</a></p>
+   </div> 
+</body>
+</html>

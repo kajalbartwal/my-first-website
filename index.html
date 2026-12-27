@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>my-first-website</title>
+</head>
+
+<body>
+
+    <!--header-->
+
+    <header class="header" id="header">
+        <div>
+            <a href="index.html">
+                <img src="lclogo.jfif" alt="logo" height="25" width="25">
+            </a>
+            <span class="logo"> Learn Coding</span>
+        </div>
+        <nav class="nav" id="nav">
+            <a href="contact.html" class="navlink">Contact</a>
+            <a href="login.html" class="navlink login">Login</a>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span> <span></span> <span></span>
+        </div>
+    </header>
+
+<!--hero section -->
+
+    <section class="container hero">
+                <!--left part-->
+        <div class="hero-text">
+        <h1 class="hero-title"> welcome to our website</h1>
+        <p>This landing page includes extra content so the footer naturally stays at the bottem of the page, without CSS
+            tricks.</p>
+
+        <h3 class="section-title">Our Mission</h3>
+        <p class="section-para">We aim to deliver the simplest example website built using HTML. NO styling frameworks- just clean classic
+            HTML.</p>
+
+        <p class="section-para">You can continue adding text, paragraphs, lists, or images. More content pushes the footer down naturally.
+        </p>
+        <p class="section-para"> We aim to deliver the simplest example website built using pure HTML. No styling framework- just clean
+            classic HTML.</p>
+        <P class="section-para" > You can continue adding text, paragraphs, lists, or images. More content pushes the footer down naturally.
+        </p>
+    
+</div>
+<!--right part-->
+          <div class="hero-image-box">      
+        <img src="htmllogo.jpg"alt="html figure" class="hero-image">
+        <h3 class="image-caption"> Figure:- HTML</h3>
+</div>
+    </section>
+
+ <!--testimonial cards-->
+
+    <section class="testimonial-section">
+        <h2 class="testimonial-heading"> What our student say</h2>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+                <p>" this channel helped me understand coding basics in the simplest way!"</p>
+                <h4> - aadarsh</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>" Clean content, beginner-friendly, and easy to navigate. Highly recommended!"</p>
+                <h4> - aman </h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>" Amajing resource for anyone starting their web development journey!"</p>
+                <h4> - krish </h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>" Amajing resource for anyone starting their web development journey!"</p>
+                <h4> - laksh </h4>
+            </div>
+</div>
+    </section>
+    <hr>
+
+    <footer class="footer">
+        <p class="footer-text"> 2026 | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        
+//hamburger logic
+const hamburger=document.getElementById("hamburger")
+const nav=document.getElementById("nav")
+
+ hamburger.addEventListener("click",()=>{
+    nav.classList.toggle("active");
+    hamburger.classList.toggle("open");
+
+ })
+//scroll logic
+
+        const header=document.getElementById("header")
+        window.addEventListener("scroll",()=>{
+            if(window.screenY>20 ){
+              header.classList.add("scrolled")
+            }else{
+            header.classList.remove("scrolled")
+            }
+        })
+    </script>
+
+</body>
+
+</html>
